@@ -1,0 +1,3 @@
+/home/abdelrahman-abdellatif/cpp/hwcpp/examples/build/CMakeFiles/demo.dir
+/home/abdelrahman-abdellatif/cpp/hwcpp/examples/build/CMakeFiles/edit_cache.dir
+/home/abdelrahman-abdellatif/cpp/hwcpp/examples/build/CMakeFiles/rebuild_cache.dir
