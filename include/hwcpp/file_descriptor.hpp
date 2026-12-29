@@ -20,7 +20,7 @@ class FileDescriptor {
   explicit FileDescriptor(int fd) noexcept : fd_(fd) {}
 
   // Destructor
-  ~FileDescriptor() { /*reset();*/ }
+  ~FileDescriptor() { reset(); }
 
   // Two owners would close twice, so forbid copying.
   /*we ban both to have the same fd, becosue if both share the same fd, and the
@@ -39,6 +39,7 @@ class FileDescriptor {
 
   // Same but checks if already an opened fd excited, then close it and open the
   // new one
+  // move assginemnt
   FileDescriptor& operator=(FileDescriptor&& other) noexcept {
     if (this != &other) {
       reset();
